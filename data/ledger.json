@@ -1,0 +1,84 @@
+[
+  {
+    "incident": {
+      "id": "4f003403-1669-488f-8699-9ff4eb5a38d2",
+      "timestamp": "2026-01-02T19:06:12.581Z",
+      "source": "Azure Monitor",
+      "type": "alert",
+      "summary": "Database Connection Pool Exhaustion on 'prod-db-01'",
+      "payload": {
+        "current_connections": 500,
+        "max_connections": 500,
+        "latency_ms": 1200,
+        "region": "East US"
+      }
+    },
+    "recommendation": {
+      "incident_id": "4f003403-1669-488f-8699-9ff4eb5a38d2",
+      "severity": "High",
+      "escalate": true,
+      "suggested_owner": "DBA-On-Call",
+      "confidence": 0.89,
+      "justification": {
+        "signals_matched": [
+          "Source: Azure Monitor",
+          "Type: alert",
+          "Pattern: Critical Infrastructure"
+        ],
+        "historical_patterns": [
+          "Matched pattern 'DB Connectivity Drop' from July 2025",
+          "Similar alerts previously resolved by immediate SRE escalation"
+        ],
+        "reasoning": "The signal indicates a potential database connectivity issue affecting core services. Historical data shows this pattern leads to a 20% revenue drop within 15 minutes if not addressed."
+      }
+    },
+    "human_action": {
+      "action": "Accept",
+      "timestamp": "2026-01-02T19:06:29.178Z",
+      "executive_name": "Executive-on-Call"
+    },
+    "id": "f5978ff8-8a92-4008-accd-c06a82b45c15",
+    "createdAt": "2026-01-02T19:06:29.194Z"
+  },
+  {
+    "incident": {
+      "id": "0728ae85-3124-4fb0-8d69-172869ddcc7d",
+      "timestamp": "2026-01-02T19:06:31.204Z",
+      "source": "Azure Monitor",
+      "type": "alert",
+      "summary": "Database Connection Pool Exhaustion on 'prod-db-01'",
+      "payload": {
+        "current_connections": 500,
+        "max_connections": 500,
+        "latency_ms": 1200,
+        "region": "East US"
+      }
+    },
+    "recommendation": {
+      "incident_id": "0728ae85-3124-4fb0-8d69-172869ddcc7d",
+      "severity": "High",
+      "escalate": true,
+      "suggested_owner": "DBA-On-Call",
+      "confidence": 0.89,
+      "justification": {
+        "signals_matched": [
+          "Source: Azure Monitor",
+          "Type: alert",
+          "Pattern: Critical Infrastructure"
+        ],
+        "historical_patterns": [
+          "Matched pattern 'DB Connectivity Drop' from July 2025",
+          "Similar alerts previously resolved by immediate SRE escalation"
+        ],
+        "reasoning": "The signal indicates a potential database connectivity issue affecting core services. Historical data shows this pattern leads to a 20% revenue drop within 15 minutes if not addressed."
+      }
+    },
+    "human_action": {
+      "action": "Override",
+      "timestamp": "2026-01-02T19:06:37.399Z",
+      "executive_name": "Executive-on-Call"
+    },
+    "id": "f051bf64-5edb-4da7-b8a6-84d1d69e4783",
+    "createdAt": "2026-01-02T19:06:37.409Z"
+  }
+]
